@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "coordinator": {
+      "source": "copybook.page",
+      "sourceUrl": "https://copybook.page",
+      "sourceType": "well-known",
+      "computedHash": "3cfe5180bed245e0b835d085ec8633175b45b6306909c101361f1e7241e61395",
+      "wellKnownDigest": "sha256:4b13867f3cb690c3048e8326e06bd7f915a7b1a4e7fac288945dc447f55e7386"
+    },
+    "parallel-goal-fleet": {
+      "source": "copybook.page",
+      "sourceUrl": "https://copybook.page",
+      "sourceType": "well-known",
+      "computedHash": "09f976994e58d5c72faff36ffb10df131dddf6034f5b57b5a28ee4558816c07d",
+      "wellKnownDigest": "sha256:908191ab735d32c46810854d6c89f85ce714cb4bafbdcaeb2f7a18ee88f8478c"
+    }
+  }
+}
